@@ -23,6 +23,8 @@ A React UI component library inspired by *The Legend of Zelda: Breath of the Wil
 一套受《塞尔达传说：旷野之息》启发的 React UI 组件库。
 83 个组件，暗色主题 + 希卡之石辉光效果，附带 AI 可消费的设计规范。
 
+> 🌍 New from the same author: [OpenWorld](https://github.com/chaos-xxl/protocol-chaos), where the things you tell your AI grow into a small 3D world of your own. 同一位作者的新项目 [方寸](https://github.com/chaos-xxl/protocol-chaos)：你跟 AI 说过的事，会长成一个属于你自己的 3D 小世界。
+
 > **Unofficial, non-commercial fan project — not affiliated with Nintendo.** 非官方、非商用粉丝创作，与任天堂无隶属关系。详见 [Disclaimer & License ↓](#disclaimer--license--声明与许可证)
 
 <div align="center">
