@@ -11,7 +11,7 @@
 [![React](https://img.shields.io/badge/React-18+-61DAFB?logo=react&labelColor=222)](https://react.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5+-3178C6?logo=typescript&logoColor=fff&labelColor=222)](https://typescriptlang.org)
 [![Vite](https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=fff&labelColor=222)](https://vitejs.dev)
-[![Cursor Ready](https://img.shields.io/badge/Cursor-Ready-A0A0A0?labelColor=222)](skill/SKILL.md)
+[![Cursor Ready](https://img.shields.io/badge/Cursor-Ready-A0A0A0?labelColor=222)](skills/zelda-hyrule-ui-style/SKILL.md)
 [![BOTW Style](https://img.shields.io/badge/Style-BOTW-E2D146?labelColor=222)](#)
 [![Bilingual](https://img.shields.io/badge/docs-EN%20%2F%20%E4%B8%AD%E6%96%87-FF9E64?labelColor=222)](#)
 
@@ -22,6 +22,8 @@ A React UI component library inspired by *The Legend of Zelda: Breath of the Wil
 
 一套受《塞尔达传说：旷野之息》启发的 React UI 组件库。
 83 个组件，暗色主题 + 希卡之石辉光效果，附带 AI 可消费的设计规范。
+
+[Install the design skill / 安装界面设计 Skill](#design-skill) · [Offline examples / 离线案例](examples/skill/)
 
 > 🌍 New from the same author: [OpenWorld](https://github.com/chaos-xxl/protocol-chaos), where the things you tell your AI grow into a small 3D world of your own. 同一位作者的新项目 [方寸](https://github.com/chaos-xxl/protocol-chaos)：你跟 AI 说过的事，会长成一个属于你自己的 3D 小世界。
 
@@ -224,43 +226,45 @@ import { SheikahBackground, SheikahScanlines, SheikahTextTitle } from 'zelda-hyr
 
 ---
 
+<a id="design-skill"></a>
+
 ## For AI Users / AI 用户指南
 
-The simplest way to use this library with AI:
+Install the [design skill](skills/zelda-hyrule-ui-style/SKILL.md) to design, implement or review a Breath of the Wild interface. It includes the Sheikah eye, ornaments, type, visual references and tools for embedding assets in offline HTML.
 
-最简单的 AI 使用方式：
+安装[界面设计 Skill](skills/zelda-hyrule-ui-style/SKILL.md) 后，可以让 AI 设计、实现或评审旷野之息风格的界面。希卡之眼、题饰、字体、参考图和离线工具都随技能提供。
 
-1. **Give your AI the GitHub link** and say "use this style to build me a landing page"
+```sh
+npx skills add chaos-xxl/zelda-hyrule-ui --skill zelda-hyrule-ui-style
+```
 
-   把 GitHub 链接丢给 AI，说"用这个风格给我做一个落地页"
+For a manual install, copy the entire [zelda-hyrule-ui-style folder](skills/zelda-hyrule-ui-style/) into your agent’s skills directory. The [Cursor rule](.cursor/rules/zelda-hyrule-ui.mdc) also works from this checkout.
 
-2. **Or** drop `skill/SKILL.md` into Cursor rules, then say "Build in Zelda style"
+手动安装请把 [zelda-hyrule-ui-style 整个目录](skills/zelda-hyrule-ui-style/) 放进工具的技能目录。用 Cursor 打开本仓库时，也可以使用[项目规则](.cursor/rules/zelda-hyrule-ui.mdc)。
 
-   或者把 `skill/SKILL.md` 放进 Cursor rules，然后说"用塞尔达风格做"
+> Use zelda-hyrule-ui-style to make a single offline HTML trail forecast. Let me switch hours and see the sky change. Keep the temperature and unit easy to read on a phone.
+>
+> 用 zelda-hyrule-ui-style 做一个单文件的离线徒步天气页。切换时段时让天色跟着变，手机上一眼能看清温度和单位。
 
-3. **Or** install the package and reference `AI_USAGE.md` for the full API
+![Trail weather with the Sheikah eye and three-ring ornaments at two different hours / 徒步天气的两个时段，眼纹与三环饰线衬托读数](skills/zelda-hyrule-ui-style/references/views/weather.jpg)
 
-   或者安装包后参考 `AI_USAGE.md` 获取完整 API
+### Offline examples / 离线案例
 
-4. **For PPT / social-card layouts**: pair with a dedicated layout skill (e.g. guizang's PPT / social-card skills) and let the AI apply the Zelda skin on top — see [`skill/references/layout-bridge.md`](skill/references/layout-bridge.md). (Interop only; their AGPL code is never merged here — this project stays MIT.)
+These three hand-refined studies show how the same motifs can frame a reading, a selection or a landscape. On GitHub, use **Download raw file** on any HTML link below, then open the file in a browser.
 
-   **做 PPT / 图文排版**：可配合专门的排版 skill（如归藏的 PPT / 图文 skill），让 AI 在其版式上套塞尔达皮——见 [`skill/references/layout-bridge.md`](skill/references/layout-bridge.md)。（仅互操作，不合并其 AGPL 代码，本项目保持 MIT。）
+三个精修案例用了同一组图形，分别衬托读数、选择和风景。点开下方 HTML 链接，在 GitHub 选择 **Download raw file**，下载后用浏览器直接打开。
+
+| Example / 案例 | Try it / 操作 | Preview / 预览 |
+|---|---|---|
+| [Trail weather · 徒步天气](examples/skill/weather.html) | Switch hours and watch the sky change · 切换时段看天色和读数 | [Two forecasts / 两个时段](skills/zelda-hyrule-ui-style/references/views/weather.jpg) |
+| [Reading journal · 阅读手记](examples/skill/reading.html) | Choose a book and change its saved page · 换书、改页码、撤销 | [Book selection / 切换书目](skills/zelda-hyrule-ui-style/references/views/reading.jpg) |
+| [Artist’s field notes · 风过北坡](examples/skill/field.html) | Open the journal and return to the painting · 展开手记，回到画面 | [Journal / 手记展开](skills/zelda-hyrule-ui-style/references/views/field.jpg) |
 
 ### AI Documentation Files / AI 文档
 
-| File | For | Purpose |
-|------|-----|---------|
-| [`skill/SKILL.md`](skill/SKILL.md) | Cursor / Copilot | Routing-layer skill (progressive disclosure) — design rules + load-on-demand `references/` for pixel-level specs |
-| [`AI_USAGE.md`](AI_USAGE.md) | AI assistants | Core API reference — 8 core components in depth; full 83-component enums in `skill/references/` |
-| [`DESIGN_PROMPT.md`](DESIGN_PROMPT.md) | v0 / Figma AI / MJ | One-click design generation prompts |
-| [`skill/references/layout-bridge.md`](skill/references/layout-bridge.md) | Cursor / Claude Code | Layout interop — pair with a layout skill to make Zelda-style PPT / 图文 / 封面 (skin-over-skeleton) |
-
-| 文件 | 面向 | 用途 |
-|------|-----|---------|
-| [`skill/SKILL.md`](skill/SKILL.md) | Cursor / Copilot | 路由层 skill（渐进披露）——设计铁律 + 按需加载的 `references/` 像素级规范 |
-| [`AI_USAGE.md`](AI_USAGE.md) | AI 编程助手 | 核心 API 手册——8 个核心组件详解；全部 83 组件枚举值见 `skill/references/` |
-| [`DESIGN_PROMPT.md`](DESIGN_PROMPT.md) | v0 / Figma AI / MJ | 一键设计生成提示词 |
-| [`skill/references/layout-bridge.md`](skill/references/layout-bridge.md) | Cursor / Claude Code | 排版互操作——配合排版 skill 做塞尔达风 PPT / 图文 / 封面（骨 + 皮） |
+- [Sheikah eye and linework / 希卡之眼与饰线](skills/zelda-hyrule-ui-style/references/identity.md) · [Offline HTML / 离线 HTML](skills/zelda-hyrule-ui-style/references/html.md) · [Credits / 素材来源](skills/zelda-hyrule-ui-style/references/credits.md)
+- [React & Vue / 框架接入](skills/zelda-hyrule-ui-style/references/frameworks.md) · [React props / React 参数](skills/zelda-hyrule-ui-style/references/api.md) · [Vue props / Vue 参数](skills/zelda-hyrule-ui-style/references/vue.md) · [Core examples / 核心组件示例](AI_USAGE.md)
+- [Slides & social cards / 演示稿与图文](skills/zelda-hyrule-ui-style/references/editorial.md) · [Layout skill interop / 配合排版技能](skill/references/layout-bridge.md) · [Design prompts / 设计提示词](DESIGN_PROMPT.md)
 
 ---
 

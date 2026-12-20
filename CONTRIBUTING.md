@@ -19,7 +19,9 @@ packages/core/      # Shared design tokens (styles/) + SVG/font assets — singl
 packages/react/     # React library → npm: zelda-hyrule-ui
 packages/vue/       # Vue 3 library → npm: zelda-hyrule-ui-vue
 demo/               # React demo site (repo root vite config)
-skill/              # AI Skill specification (serves both frameworks)
+skills/zelda-hyrule-ui-style/  # Installable design skill for HTML, React and Vue
+examples/skill/      # Standalone offline HTML examples
+skill/references/    # Legacy reference and contributor notes
 docs/               # Project documentation
 ```
 

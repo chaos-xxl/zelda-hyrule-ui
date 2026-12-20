@@ -2,9 +2,8 @@
 
 > FOR AI CODE ASSISTANTS: This file is a machine-readable API reference for `zelda-hyrule-ui`.
 > It covers the **8 core components in depth** (props / imports / defaults, copied verbatim from source).
-> The library has **83 components total** — for the full set, their valid prop enums, and pixel-level
-> specs, also consult `skill/references/props-quickref.md` and `skill/references/components-full.md`.
-> Do NOT invent props: if a prop isn't documented here, check those skill files before guessing.
+> For all **83 React components**, see the [versioned prop reference](skills/zelda-hyrule-ui-style/references/api.md). Check the installed types for other versions.
+> For visual design and review, start with [zelda-hyrule-ui-style](skills/zelda-hyrule-ui-style/SKILL.md).
 
 ## 0. Setup (once per project)
 
@@ -17,7 +16,7 @@ npm install zelda-hyrule-ui
 import 'zelda-hyrule-ui/style';  // MUST import BEFORE any component usage
 ```
 
-Fonts: Hylia Serif is bundled. Roboto must be loaded via Google Fonts:
+Hylia Serif is bundled. Use the host project’s body font. Online projects can load Roboto from Google Fonts.
 
 ```html
 <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap" rel="stylesheet" />
@@ -29,13 +28,12 @@ react      >= 18.0.0
 react-dom  >= 18.0.0
 ```
 
-Global aesthetics preset (dark theme + Sheikah glow + double-border structure) is
-applied via `zelda-hyrule-ui/style`.
+`zelda-hyrule-ui/style` supplies the component styles. Set the page layout, background and focus treatment in the host app.
 
 ## 1. Core API (8 components — in depth)
 
 > These 8 are documented exhaustively below. For the other 75 components, see
-> `skill/references/props-quickref.md` (valid prop enums) and `skill/references/components-full.md`.
+> the [React prop reference](skills/zelda-hyrule-ui-style/references/api.md) and the installed package declarations.
 
 All named exports from `zelda-hyrule-ui`:
 
@@ -348,7 +346,7 @@ function LandingPage() {
 Follow these strictly; violations are bugs:
 
 1. Import style only once: `import 'zelda-hyrule-ui/style';` at app entry. Do not re-import per component.
-2. Do NOT invent props. Every prop used must appear verbatim in section 1. No `variant="outline"`, `theme`, `color="blue"` etc. unless listed.
+2. Check prop names and values against the installed declarations. Use section 1 for the eight core examples.
 3. `Modal.open` is required; always provide a matching `onClose` or the dialog cannot be dismissed.
 4. `HealthBar.current` and `HealthBar.max` are required. `current` must be ≤ `max`.
 5. `StaminaWheel.value` is required and must be between 0 and 1.
@@ -359,13 +357,13 @@ Follow these strictly; violations are bugs:
 10. Loading `size` values are `small | middle | large` — NOT `xs`, `xl`, `tiny`.
 11. Do NOT import from deep paths (`zelda-hyrule-ui/lib/...`, `zelda-hyrule-ui/src/...`). Only the package root and `zelda-hyrule-ui/style` are public.
 12. TypeScript: always import types from the package root, not from internal files.
-13. Design tokens (colors, radii, shadows) are NOT exposed as CSS custom properties by default. To match the design elsewhere, hard-code values from `SKILL.md`.
-14. Never use `background: white` or `background: #fff` anywhere — it breaks the dark theme.
-15. Never use `border-radius > 16px` on interactive elements — zelda UI is angular, not pill-shaped.
-16. All text in buttons and dialogs must be italic. Use `font-style: italic` if writing custom text.
+13. For custom surfaces, consult the [Less variables](skills/zelda-hyrule-ui-style/references/core-tokens.less) and inspect the installed component styles before introducing project tokens.
+14. Keep the Sheikah eye and its characteristic linework legible on themed primary screens, including small screens.
+15. Use the [original ornaments and corners](skills/zelda-hyrule-ui-style/references/identity.md) to frame the title, reading or selection. Respect the host layout for local changes.
+16. Use Hylia Serif for short Latin headings or prominent numbers. Choose upright, legible body type and appropriate CJK fonts for Chinese text.
 17. Keyword highlights in Dialog use specific colors: items = `#6BDECC`, locations/danger = `#F15050`, yellow emphasis = `#E2D146`.
-18. The page background should always be `#66645D` or darker. Never use light backgrounds.
-19. Focus states use `outline: 2px solid #3CD3FC; outline-offset: 2px;` — never browser default blue.
+18. Check text contrast over the actual background. Let bright landscapes show through and darken only the areas needed for legibility.
+19. Preserve visible keyboard focus. On dark surfaces, try `outline: 2px solid #3CD3FC; outline-offset: 2px;` and verify contrast.
 
 ## 4. Where to read more
 
@@ -376,12 +374,12 @@ Shipped inside the npm package (available under `node_modules/zelda-hyrule-ui/`)
 
 Repo-only (NOT published to npm — read on GitHub):
 
-• `skill/SKILL.md` — exhaustive style spec, every hex / px / keyframe
+• [Design skill](skills/zelda-hyrule-ui-style/SKILL.md) — composition, visual identity, framework guides and offline HTML
 • `DESIGN_PROMPT.md` — prompts for v0 / Figma AI / MJ / DALL-E
 • `FIGMA_REFERENCE.md` — complete Figma node ID index
 • GitHub: https://github.com/chaos-xxl/zelda-hyrule-ui
 
-When to use which: API shape / legal prop values → this file. Pixel-exact CSS → `SKILL.md`. Feeding another design AI → `DESIGN_PROMPT.md`.
+For visual details, see [colour, type and contrast](skills/zelda-hyrule-ui-style/references/surfaces.md). For API details, check the [framework guide](skills/zelda-hyrule-ui-style/references/frameworks.md) and installed declarations.
 
 ## 5. Minimal boilerplate (copy-paste-ready)
 

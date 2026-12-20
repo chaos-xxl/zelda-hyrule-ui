@@ -95,11 +95,11 @@ Implementation via [zelda-hyrule-ui](https://github.com/chaos-xxl/zelda-hyrule-u
 ## Other Acknowledgments
 
 - **Architecture inspiration**: [`animal-island-ui`](https://github.com/guokaigdg/animal-island-ui) by guokaigdg — the project structure (component library + AI skill + design prompt) follows the pattern established here.
-- **Hylia Serif font**: Custom Zelda-inspired typeface, included in `src/assets/fonts/HyliaSerif.ttf` (community-created Zelda font).
+- [**Hylia Serif Beta**](https://artsyomni.com/hyliaserif) by Omni Jacala is included in `packages/core/assets/fonts/` and the standalone skill. See the [author’s distribution notes](https://artsyomni.com/hyliaserif/download).
 - **Cinzel font**: via Google Fonts (Open Font License).
 - **Roboto font**: via Google Fonts (Apache License 2.0).
 
 - **架构灵感**：参考了 guokaigdg 的 [`animal-island-ui`](https://github.com/guokaigdg/animal-island-ui) 项目结构（组件库 + AI skill + 设计提示词）。
-- **Hylia Serif 字体**：塞尔达粉丝社区创作的字体，存放于 `src/assets/fonts/`。
+- [**Hylia Serif Beta**](https://artsyomni.com/hyliaserif) 由 Omni Jacala 创作，收录在 `packages/core/assets/fonts/` 及独立技能中。请参阅[作者的分发说明](https://artsyomni.com/hyliaserif/download)。
 - **Cinzel 字体**：Google Fonts（Open Font License）。
 - **Roboto 字体**：Google Fonts（Apache License 2.0）。

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Zelda · Hyrule UI"
+  short_description: "用希卡之眼、饰线和光影层次，设计一眼能认出的旷野之息风格界面"
+  default_prompt: "用 $zelda-hyrule-ui-style 把当前页面设计成旷野之息风格，保留原有内容与操作，让希卡之眼和纹样融入构图。"
